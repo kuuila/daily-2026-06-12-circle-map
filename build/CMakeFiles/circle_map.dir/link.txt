@@ -1,1 +1,0 @@
-/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/circle_map.dir/circle_map.cpp.o -o circle_map  /usr/lib/x86_64-linux-gnu/libSDL2.so 
